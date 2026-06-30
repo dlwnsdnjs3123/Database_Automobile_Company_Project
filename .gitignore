@@ -1,0 +1,9 @@
+*.exe
+*.obj
+*.dll
+*.pdb
+*.ilk
+*.lib
+*.exp
+.vs/
+.vscode/
